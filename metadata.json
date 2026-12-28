@@ -1,0 +1,6 @@
+{
+  "name": "PUMP BOT — إدارة رأس المال والصفقات",
+  "description": "تطبيق ويب عربي سريع لإدارة رأس المال وتسجيل صفقات بوت التداول PUMP BOT بعملة AVS مع تقارير Excel احترافية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
